@@ -1,6 +1,6 @@
 # Machine Learning Practicals
 
-\<p align="center">   \<b>A collection of hands-on Machine Learning practicals implemented using Python.\</b> \</p>
+A collection of hands-on Machine Learning practicals implemented using Python.
 
 This repository contains practical implementations of fundamental Machine Learning concepts and algorithms. It covers numerical computing, regression, classification, clustering, dimensionality reduction, and association rule learning.
 
