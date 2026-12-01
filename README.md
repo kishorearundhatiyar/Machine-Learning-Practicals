@@ -163,21 +163,6 @@ Machine-Learning-Practicals/
 | `Journal.md` | Contains the practical's aim, theory, algorithm, procedure, observations, and conclusion in journal format. |
 | `main.py` | Contains the Python implementation of the corresponding Machine Learning practical. |
 
-
-## 📊 Datasets
-
-The practicals may use datasets for model training, testing, analysis, and visualization.
-
-Dataset sources may include:
-
-- Built-in datasets available through Python Machine Learning libraries
-- CSV or other tabular datasets
-- Sample or manually created datasets for demonstrating algorithms
-
-Dataset names, download links, and instructions for obtaining external data should be checked within the respective practical folder or notebook.
-
-Datasets are not assumed to be included in every practical.
-
 ---
 
 ## 🔄 Reproducibility
